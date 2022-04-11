@@ -1,6 +1,4 @@
-# Documentation
-
-## Index
+## Summary
 
 - [Add maven dependency](#Add-maven-dependency)
 - [Creating our Entity](#Creating-our-Entity)
